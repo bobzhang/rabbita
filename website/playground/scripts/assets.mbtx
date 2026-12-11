@@ -359,8 +359,8 @@ fn render_manifest(
   pkg_sources.push(quoted("user/app/main:playground:/main"))
 
   let imports : Array[String] = [
-    "{" + field_str("path", "moonbit-community/rabbita") + "," + field_str("alias", "rabbita") + "}",
-    "{" + field_str("path", "moonbit-community/rabbita/html") + "," + field_str("alias", "html") + "}",
+    "{" + field_str("path", "bobzhang/rabbita") + "," + field_str("alias", "rabbita") + "}",
+    "{" + field_str("path", "bobzhang/rabbita/html") + "," + field_str("alias", "html") + "}",
     "{" + field_str("path", "moonbitlang/core/prelude") + "," + field_str("alias", "prelude") + "}",
   ]
 
@@ -435,7 +435,7 @@ async fn collect_playground_packages(
 
   for pkg_value in package_values {
     let pkg = json_object(pkg_value)
-    if string_field(pkg, "root") == "moonbit-community/rabbita" {
+    if string_field(pkg, "root") == "bobzhang/rabbita" {
       let id = package_id(pkg)
       selected_ids.push(id)
       pending_ids.push(id)

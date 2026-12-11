@@ -1,8 +1,8 @@
 import {
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/common",
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/sub",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/common",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/sub",
   "moonbitlang/core/immut/vector",
   "moonbitlang/core/string",
 }

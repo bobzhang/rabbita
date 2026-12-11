@@ -711,7 +711,7 @@ pub type Resource[T] = Val[Status[T]]
 ///
 /// ```mbt nocheck
 /// fn chapter() -> Val[Html] {
-///   // Import "moonbit-community/rabbita/http" as @http in moon.pkg.
+///   // Import "bobzhang/rabbita/http" as @http in moon.pkg.
 ///   let chapter = @rabbita.create_resource(inject => {
 ///     @http.get("/chapter.md").expect_text(inject)
 ///   })

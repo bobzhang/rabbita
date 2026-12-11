@@ -1,13 +1,13 @@
 import {
   "moonbit-community/rui/internal/checkbox_view",
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/dialog",
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/js",
-  "moonbit-community/rabbita/sub",
-  "moonbit-community/rabbita/svg",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/dialog",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/js",
+  "bobzhang/rabbita/sub",
+  "bobzhang/rabbita/svg",
   "moonbitlang/core/string",
 }
 

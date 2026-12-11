@@ -1,5 +1,5 @@
 import {
-  "moonbit-community/rabbita/dom",
+  "bobzhang/rabbita/dom",
 }
 
 warnings = "-unused_package"

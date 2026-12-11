@@ -1,5 +1,5 @@
 import {
-  "moonbit-community/rabbita/server" @rabbita_server,
+  "bobzhang/rabbita/server" @rabbita_server,
   "example/document/app",
   "moonbitlang/moonback",
   "moonbitlang/core/json",

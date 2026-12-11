@@ -3,7 +3,7 @@ name = "username/rabbita-tailwind"
 version = "0.2.0"
 
 import {
-  "moonbit-community/rabbita@0.16.5",
+  "bobzhang/rabbita@0.16.5",
 }
 
 readme = "README.md"

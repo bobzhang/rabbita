@@ -2,8 +2,8 @@
 package "local/rabbita-e2e-rui/fixture"
 
 import {
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/html",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/html",
 }
 
 // Values

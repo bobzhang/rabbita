@@ -2,8 +2,8 @@
 package "Yoorkin/shiki"
 
 import {
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/html",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/html",
 }
 
 // Values

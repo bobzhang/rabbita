@@ -1,7 +1,7 @@
 import {
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/js",
-  "moonbit-community/rabbita/cmd",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/js",
+  "bobzhang/rabbita/cmd",
 }
 
 warnings = "-unused_package"

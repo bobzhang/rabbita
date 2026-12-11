@@ -1,8 +1,8 @@
 import {
-  "moonbit-community/rabbita/internal/vdom",
-  "moonbit-community/rabbita/variant",
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/html",
+  "bobzhang/rabbita/internal/vdom",
+  "bobzhang/rabbita/variant",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/html",
 }
 
 supported_targets = "js+native+wasm"

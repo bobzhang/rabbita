@@ -1,7 +1,7 @@
 import {
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/sub",
-  "moonbit-community/rabbita/html",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/sub",
+  "bobzhang/rabbita/html",
   "moonbitlang/core/immut/sorted_map",
   "moonbitlang/core/immut/vector",
 }

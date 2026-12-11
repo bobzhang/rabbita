@@ -2,8 +2,8 @@
 package "moonbit-community/rui/internal/checkbox_view"
 
 import {
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/html",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/html",
 }
 
 // Values

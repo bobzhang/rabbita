@@ -1,16 +1,16 @@
-name = "moonbit-community/rabbita"
+name = "bobzhang/rabbita"
 
 version = "0.18.0"
 
 readme = "README.md"
 
-repository = "https://github.com/moonbit-community/rabbita"
+repository = "https://github.com/bobzhang/rabbita"
 
 license = "Apache-2.0"
 
 keywords = [ "functional", "html", "UI", "web", "TEA" ]
 
-description = "functional Web UI framework for MoonBit"
+description = "Temporary fork of moonbit-community/rabbita: html.node namespace, Attrs::on, public Attrs::property"
 
 preferred_target = "js"
 

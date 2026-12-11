@@ -3,7 +3,7 @@ name = "Yoorkin/shiki"
 version = "0.1.2"
 
 import {
-  "moonbit-community/rabbita@0.18.0",
+  "bobzhang/rabbita@0.18.0",
 }
 
 readme = "README.md"

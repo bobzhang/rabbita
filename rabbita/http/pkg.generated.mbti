@@ -1,9 +1,9 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "moonbit-community/rabbita/http"
+package "bobzhang/rabbita/http"
 
 import {
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/dom",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/dom",
   "moonbitlang/core/json",
 }
 

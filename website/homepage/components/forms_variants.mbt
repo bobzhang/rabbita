@@ -388,7 +388,7 @@ const FormsFieldResponsiveCode : String =
   #|        @rui.field_content([
   #|          @rui.input(
   #|            id="forms-variants-field-responsive",
-  #|            placeholder="moonbit-community/rabbita",
+  #|            placeholder="bobzhang/rabbita",
   #|          ),
   #|          @rui.field_description("Paste a repository path or URL."),
   #|        ]),
@@ -1461,7 +1461,7 @@ fn forms_field_variants(form_composition : @html.Html) -> @html.Html {
               @rui.field_content([
                 @rui.input(
                   id="forms-variants-field-responsive",
-                  placeholder="moonbit-community/rabbita",
+                  placeholder="bobzhang/rabbita",
                 ),
                 @rui.field_description("Paste a repository path or URL."),
               ]),

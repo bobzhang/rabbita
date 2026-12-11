@@ -1,7 +1,7 @@
 import {
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/dom",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/dom",
   "Yoorkin/shiki",
 }
 

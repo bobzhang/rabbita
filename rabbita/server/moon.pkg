@@ -1,6 +1,6 @@
 import {
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita",
   "moonbitlang/moonback/middlewares/unstable_static" @static,
   "moonbitlang/core/async/fs",
   "moonbitlang/core/env",

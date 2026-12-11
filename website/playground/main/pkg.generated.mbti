@@ -2,7 +2,7 @@
 package "user/pure-playground/main"
 
 import {
-  "moonbit-community/rabbita/cmd",
+  "bobzhang/rabbita/cmd",
   "moonbitlang/core/json",
 }
 

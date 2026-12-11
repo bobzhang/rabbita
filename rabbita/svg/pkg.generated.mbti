@@ -1,9 +1,9 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "moonbit-community/rabbita/svg"
+package "bobzhang/rabbita/svg"
 
 import {
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/internal/vdom",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/internal/vdom",
 }
 
 // Values

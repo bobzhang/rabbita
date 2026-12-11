@@ -2,8 +2,8 @@
 package "example/document/app"
 
 import {
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/html",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/html",
   "moonbitlang/core/json",
 }
 

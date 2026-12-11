@@ -1,8 +1,8 @@
 import {
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/variant",
-  "moonbit-community/rabbita/js",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/variant",
+  "bobzhang/rabbita/js",
   "moonbitlang/core/ref",
 }
 

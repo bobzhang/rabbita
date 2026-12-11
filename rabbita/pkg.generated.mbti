@@ -1,11 +1,11 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "moonbit-community/rabbita"
+package "bobzhang/rabbita"
 
 import {
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/common",
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/sub",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/common",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/sub",
   "moonbitlang/core/immut/vector",
 }
 

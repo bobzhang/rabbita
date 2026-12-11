@@ -1,13 +1,13 @@
 import {
   "moonbit-community/rui/internal/checkbox_view",
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/clipboard",
-  "moonbit-community/rabbita/svg",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/clipboard",
+  "bobzhang/rabbita/svg",
   "moonbit-community/cmark/cmark",
 }
 
 import {
-  "moonbit-community/rabbita",
+  "bobzhang/rabbita",
   "moonbitlang/core/async",
 } for "test"
 

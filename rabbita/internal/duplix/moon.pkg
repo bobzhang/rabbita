@@ -1,8 +1,8 @@
 import {
   "moonbitlang/core/queue",
   "moonbitlang/core/immut/vector",
-  "moonbit-community/rabbita/common",
-  "moonbit-community/rabbita/internal/slotmap",
+  "bobzhang/rabbita/common",
+  "bobzhang/rabbita/internal/slotmap",
 }
 
 import {

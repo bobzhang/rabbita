@@ -1,17 +1,17 @@
 import {
-  "moonbit-community/rabbita/internal/vdom",
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/common",
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/sub",
+  "bobzhang/rabbita/internal/vdom",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/common",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/sub",
   "moonbitlang/core/queue",
   "moonbitlang/core/json",
-  "moonbit-community/rabbita/js",
+  "bobzhang/rabbita/js",
   "moonbitlang/core/async",
-  "moonbit-community/rabbita/internal/key",
-  "moonbit-community/rabbita/internal/any",
-  "moonbit-community/rabbita/internal/slotmap",
-  "moonbit-community/rabbita/internal/duplix",
+  "bobzhang/rabbita/internal/key",
+  "bobzhang/rabbita/internal/any",
+  "bobzhang/rabbita/internal/slotmap",
+  "bobzhang/rabbita/internal/duplix",
 }
 
 warnings = "-unused_package"

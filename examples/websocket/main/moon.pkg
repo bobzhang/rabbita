@@ -1,9 +1,9 @@
 import {
   "moonbitlang/core/json",
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/sub",
-  "moonbit-community/rabbita/websocket",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/sub",
+  "bobzhang/rabbita/websocket",
 }
 
 supported_targets = "js"

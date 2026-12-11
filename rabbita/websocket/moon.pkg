@@ -1,7 +1,7 @@
 import {
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/sub",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/sub",
   "moonbitlang/core/debug",
   "moonbitlang/core/json",
   "moonbitlang/core/ref",

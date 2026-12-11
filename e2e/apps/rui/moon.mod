@@ -4,7 +4,7 @@ version = "0.1.0"
 
 import {
   "moonbit-community/rui@0.5.3",
-  "moonbit-community/rabbita@0.18.0",
+  "bobzhang/rabbita@0.18.0",
 }
 
 license = "Apache-2.0"

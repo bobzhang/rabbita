@@ -1,9 +1,9 @@
 import {
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/common",
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/sub",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/common",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/sub",
 }
 
 supported_targets = "js"

@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "moonbit-community/rabbita/url"
+package "bobzhang/rabbita/url"
 
 import {
   "moonbitlang/core/debug",

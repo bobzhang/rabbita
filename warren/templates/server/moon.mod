@@ -3,7 +3,7 @@ name = "local/__WARREN_PROJECT_NAME__"
 version = "0.1.0"
 
 import {
-  "moonbit-community/rabbita@__RABBITA_VERSION__",
+  "bobzhang/rabbita@__RABBITA_VERSION__",
   "moonbitlang/async@0.22.4",
   "moonbitlang/moonback@0.8.4",
   "moonbitlang/x@0.5.1",

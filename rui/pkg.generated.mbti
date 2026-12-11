@@ -2,9 +2,9 @@
 package "moonbit-community/rui"
 
 import {
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/html",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/html",
   "moonbitlang/core/debug",
 }
 

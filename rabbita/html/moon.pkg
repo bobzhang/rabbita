@@ -1,16 +1,16 @@
 import {
-  "moonbit-community/rabbita/internal/vdom",
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/common",
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/variant",
+  "bobzhang/rabbita/internal/vdom",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/common",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/variant",
   "moonbitlang/core/debug",
   "moonbitlang/core/immut/vector",
   "moonbitlang/core/list",
 }
 
 import {
-  "moonbit-community/rabbita",
+  "bobzhang/rabbita",
 } for "test"
 
 warnings = "-unused_package"

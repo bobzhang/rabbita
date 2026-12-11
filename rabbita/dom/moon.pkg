@@ -1,5 +1,5 @@
 import {
-  "moonbit-community/rabbita/js",
+  "bobzhang/rabbita/js",
 }
 
 warnings = "-unused_package"

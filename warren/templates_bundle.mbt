@@ -54,8 +54,8 @@ let _embed_main_mbt : String =
 ///|
 let _embed_moon_pkg : String =
   #|import {
-  #|  "moonbit-community/rabbita",
-  #|  "moonbit-community/rabbita/html",
+  #|  "bobzhang/rabbita",
+  #|  "bobzhang/rabbita/html",
   #|}
   #|
   #|supported_targets = "js"
@@ -180,7 +180,7 @@ let _embed_moon_mod : String =
   #|version = "0.1.0"
   #|
   #|import {
-  #|  "moonbit-community/rabbita@__RABBITA_VERSION__",
+  #|  "bobzhang/rabbita@__RABBITA_VERSION__",
   #|}
   #|
   #|readme = "README.md"
@@ -253,7 +253,7 @@ let _embed_moon_mod_2 : String =
   #|version = "0.1.0"
   #|
   #|import {
-  #|  "moonbit-community/rabbita@__RABBITA_VERSION__",
+  #|  "bobzhang/rabbita@__RABBITA_VERSION__",
   #|}
   #|
   #|readme = "README.md"
@@ -272,8 +272,8 @@ let _embed_moon_mod_2 : String =
 ///|
 let _embed_moon_pkg_2 : String =
   #|import {
-  #|  "moonbit-community/rabbita",
-  #|  "moonbit-community/rabbita/html",
+  #|  "bobzhang/rabbita",
+  #|  "bobzhang/rabbita/html",
   #|}
   #|
   #|supported_targets = "js"
@@ -363,7 +363,7 @@ let _embed_server_moon_mod : String =
   #|version = "0.1.0"
   #|
   #|import {
-  #|  "moonbit-community/rabbita@__RABBITA_VERSION__",
+  #|  "bobzhang/rabbita@__RABBITA_VERSION__",
   #|  "moonbitlang/async@0.22.4",
   #|  "moonbitlang/moonback@0.8.4",
   #|  "moonbitlang/x@0.5.1",

@@ -1,14 +1,14 @@
 import {
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/url",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/url",
   "moonbitlang/core/async/http" @async_http,
   "moonbitlang/core/encoding/utf8",
   "moonbitlang/core/json",
 }
 
 import {
-  "moonbit-community/rabbita/internal/key",
+  "bobzhang/rabbita/internal/key",
   "moonbitlang/core/async",
 } for "wbtest"
 

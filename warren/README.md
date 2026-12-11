@@ -47,7 +47,7 @@ selected port, and leaves HTTP/static serving to the program. In `warren dev`,
 `--direct` implies `--server-entry ""` and therefore uses the built-in server.
 Warren also sets `WARREN_CLIENT` to an external reload script served by its
 development hub. Rabbita SSR applications can inject this script through
-`moonbit-community/rabbita/server/plugin`, without depending on a particular
+`bobzhang/rabbita/server/plugin`, without depending on a particular
 HTTP server library. `WARREN_MODE` is set to `DEV`.
 Successful browser rebuilds replace the assets in `WARREN_DIST` and reload
 connected pages without modifying `index.js` or restarting an unchanged server.

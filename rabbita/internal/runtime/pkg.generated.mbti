@@ -1,12 +1,12 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "moonbit-community/rabbita/internal/runtime"
+package "bobzhang/rabbita/internal/runtime"
 
 import {
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/internal/duplix",
-  "moonbit-community/rabbita/internal/slotmap",
-  "moonbit-community/rabbita/internal/vdom",
-  "moonbit-community/rabbita/sub",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/internal/duplix",
+  "bobzhang/rabbita/internal/slotmap",
+  "bobzhang/rabbita/internal/vdom",
+  "bobzhang/rabbita/sub",
   "moonbitlang/core/ref",
 }
 

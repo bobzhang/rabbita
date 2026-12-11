@@ -1,7 +1,7 @@
 import {
   "moonbit-community/rui",
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/html",
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/html",
 }
 
 supported_targets = "js"

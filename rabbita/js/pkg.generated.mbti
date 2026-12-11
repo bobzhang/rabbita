@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "moonbit-community/rabbita/js"
+package "bobzhang/rabbita/js"
 
 import {
   "moonbitlang/core/async/js_async",

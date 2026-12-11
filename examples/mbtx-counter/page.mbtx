@@ -1,7 +1,7 @@
 ----
 import {
-  "moonbit-community/rabbita@0.17.1",
-  "moonbit-community/rabbita@0.17.1/html" @html,
+  "bobzhang/rabbita@0.17.1",
+  "bobzhang/rabbita@0.17.1/html" @html,
 }
 ----
 

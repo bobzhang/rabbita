@@ -1,8 +1,8 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "moonbit-community/rabbita/internal/duplix"
+package "bobzhang/rabbita/internal/duplix"
 
 import {
-  "moonbit-community/rabbita/common",
+  "bobzhang/rabbita/common",
   "moonbitlang/core/immut/vector",
 }
 
